@@ -3,11 +3,11 @@ var twoSum = function(nums, target) {
   for(let i=0; i<nums.length; i++)
   {
     
-    const complement=target-nums[i];
+    const complement=target-nums[i]; // 6-3=3 , 6-2=4 , 6-4=2
     if(newArr.hasOwnProperty(complement))
-        return [i, newArr[complement]];
+        return [i, newArr[complement]]; //[2,1]
 
-    newArr[nums[i]]=i;
+    newArr[nums[i]]=i; //{3:0 , 2:1 }
   }
 
 };
